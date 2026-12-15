@@ -7,12 +7,14 @@
     <h1 screen-xxs="fontsize:[170%]" screen-md="fontsize:[220%]" bold>Pricing</h1>
     <h5 color="silver" margintop="1rem" lineheight="1.6">Simple, transparent pricing for everyone.</h5>
     <div margintop="2rem">
-      <span id="tab-personal" radius="1rem 0rem 0rem 1rem" padding="0 1.5rem" lineheight="2.2" border="1px solid silver"
-        class="button" bgcolor="gold" color="black" minwidth="8.5rem"
-        click="show:#pricing-personal;hide:#pricing-organization;bgcolor:[gold]:#tab-personal;color:[black]:#tab-personal;bgcolor:[rgba(0,0,0,.5)]:#tab-organization;color:[silver]:#tab-organization">Personal</span><span
+      <button id="tab-personal" radius="1rem 0rem 0rem 1rem" padding="0 1.5rem" lineheight="2.2" border="1px solid silver"
+        bgcolor="gold" color="black" minwidth="8.5rem"
+        click="show:#pricing-personal;hide:#pricing-organization;color:[black];bgcolor:[gold];color:#tab-organization:[silver];bgcolor:#tab-organization:[rgba(0,0,0,.5)]"
+        onclicked="bgcolor:[gold];color:[black]">Personal</button><button
         id="tab-organization" radius="0rem 1rem 1rem 0rem" padding="0 1.5rem" lineheight="2.2" border="1px solid silver"
-        borderleft="0" bgcolor="rgba(0,0,0, .5)" color="silver" minwidth="8.5rem" class="button"
-        click="show:#pricing-organization;hide:#pricing-personal;bgcolor:[gold]:#tab-organization;color:[black]:#tab-organization;bgcolor:[rgba(0,0,0,.5)]:#tab-personal;color:[silver]:#tab-personal">Organization</span>
+        borderleft="0" bgcolor="rgba(0,0,0, .5)" color="silver" minwidth="8.5rem"
+        click="show:#pricing-organization;hide:#pricing-personal;color:[black];bgcolor:[gold];color:#tab-personal:[silver];bgcolor:#tab-personal:[rgba(0,0,0,.5)]"
+        onclicked="bgcolor:[gold];color:[black]">Organization</button>
     </div>
   </section>
 
